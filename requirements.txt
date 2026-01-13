@@ -1,0 +1,6 @@
+uvicorn
+fastapi
+dotenv
+langchain
+langchain-community
+langchain-groq
